@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-sib1604",
+  "source_url": "https://www.metmuseum.org/art/collection/search/357206",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Newes Modelbuch in Kupffer",
+    "accessionNumber": "29.59.3(1-70)",
+    "objectDate": "1604",
+    "medium": "Etching",
+    "dimensions": "Overall: 5 11/16 x 7 1/16 x 3/4 in. (14.5 x 18 x 1.9 cm)",
+    "creditLine": "Gift of Charles R. Richards, 1929",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 87513,
+        "role": "Artist",
+        "name": "Johann Sibmacher",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500077778",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q74965",
+        "gender": ""
+      },
+      {
+        "constituentID": 104729,
+        "role": "Publisher",
+        "name": "Balthasar Caymox",
+        "constituentULAN_URL": "(not assigned)",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q43305235",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "leaf_count": 67,
+    "expected_leaves": 68,
+    "numbered_plates": 58,
+    "notes": [
+      "According to Lotz, this second Sibmacher pattern book had five editions, beginning in 1601. The 1602 edition had the same contents.",
+      "The Met identifies plates 1–37 as embroidery, 38–55 as cut linen and reticella, and 56–58 as gold embroidery.",
+      "The second leaf of the dedication was supplied and the right side of the first title was restored.",
+      "The volume has white vellum covers and contains a letter from Molini and Green dated 16 April 1896."
+    ]
+  },
+  "provenance": [
+    "Charles R. Richards; Vendor: Bernard Quaritch, Ltd. (British)"
+  ],
+  "exhibition_history": [
+    "New York. The Metropolitan Museum of Art. \"Early Pattern Books, Lace, Embroidery, and Woven Textiles,\" March 15–May 30, 1938.",
+    "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016."
+  ],
+  "catalogue_raisonne": [
+    "Lotz 38c, Paliser 91, Destailleur 1640, Adresen-Peintre Graveur II.409.140, Druqulin p. 9.185, Graesse VIp. 400, Guilmard 374.57a, Univ.Cat.II.p. 1884, Brunet Suppl. I.368, Nagler, Mon.III.1484.57, Hymans p. 273, S.K.B. 1496 (1602 ed.), Bocher 140 (?)"
+  ],
+  "references": [
+    {
+      "author": "Arthur Lotz",
+      "title": "Bibliographie der Modelbücher",
+      "year": 1963,
+      "catalogue_number": "38c",
+      "page": "90",
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 38c, 90."
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/357206",
+      "role": "Museum object record",
+      "object_id": 357206
+    }
+  ],
+  "access_notes": [],
+  "related_publications": [
+    {
+      "title": "Fashion & Virtue: Textile Patterns and the Print Revolution, 1520–1620",
+      "author": "Femke Speelberg",
+      "year": 2015,
+      "publisher": "The Metropolitan Museum of Art",
+      "type": "Metropolitan Museum of Art Bulletin",
+      "url": "https://www.metmuseum.org/met-publications/fashion-and-virtue-textile-patterns-and-the-print-revolution-1520-1620",
+      "relation": "Publication associated with the exhibition listed for this object"
+    }
+  ],
+  "related_exhibitions": [
+    {
+      "title": "Fashion & Virtue: Textile Patterns and the Print Revolution, 1520–1620",
+      "start_date": "2015-10-20",
+      "end_date": "2016-01-10",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2015/fashion-and-virtue"
+    }
+  ],
+  "dataset_catalogue": {
+    "code": "sib1604",
+    "title": "Newes Modelbuch in Kupffer",
+    "author": "Johann Sibmacher (active 1590–1611)",
+    "publisher": "Balthasar Caymox",
+    "place": "Nuremberg",
+    "country": "Germany",
+    "year": "1604",
+    "year_note": "Lotz lists five editions; first 1601, second 1602",
+    "kind": "printed pattern book (etching)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "29.59.3(1-70)",
+    "record_url": "https://www.metmuseum.org/art/collection/search/357206",
+    "rights": "Public domain (Met Open Access)",
+    "rights_source": "Met record: 'Public Domain'; Met Open Access: public domain images free for any use",
+    "images": "DP359635, DP363789-DP363862",
+    "chart_plates": "1-37",
+    "notes": "58 plates: 1-37 embroidery, 38-55 cut-linen and reticella, 56-58 gold embroidery (Met). Gift of Charles R. Richards, 1929.",
+    "lat": "49.4539",
+    "lon": "11.0775",
+    "status": "partly digitised (26 charts)",
+    "first_edition": "1601",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "recorded"
+  }
+}
