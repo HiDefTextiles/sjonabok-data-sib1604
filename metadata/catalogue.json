@@ -74,6 +74,22 @@
       "year": 2017,
       "role": "bibliographic index",
       "scope": "Bibliographic index for identifying editions and scan witnesses."
+    },
+    {
+      "title": "Johann Sibmacher’s Neues Stick- und Spitzen-Musterbuch in 60 Blattern",
+      "year": 1881,
+      "source_type": "Facsimile",
+      "role": "secondary source",
+      "scope": "Boston Public Library scan of the Wasmuth reproduction based on the 1604 edition.",
+      "url": "https://archive.org/details/Sibmacher60Blattern1604Wasmuth1881BPL"
+    },
+    {
+      "title": "Joh. Sibmacher’s Kreuzstich-Muster",
+      "year": 1886,
+      "source_type": "Facsimile",
+      "role": "secondary source",
+      "scope": "Cross-stitch selection of 36 plates from the 1604 edition. Full online scan access has not been verified.",
+      "url": "https://archive.org/details/siebmacher16041886johclark"
     }
   ],
   "linked_records": [
