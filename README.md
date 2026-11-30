@@ -11,3 +11,7 @@ Extracted from [Sjonabok at 95e1da9a465e](https://github.com/HiDefTextiles/Sjona
 [Browse source images and licence information](images/README.md).
 
 [Browse the Met catalogue metadata and references](metadata/README.md).
+
+## Facsimile plate concordance
+
+The [plate mapping](books/facsimile-plate-map.csv) links visually corresponding pages in later facsimiles and a surviving original copy. PDF pages are one-based. Plate sequence counts pattern plates in scan order, excluding front matter. The matched copy is a comparison witness. The publisher’s source copy is unverified. Each mapped plate can contain several motifs.
